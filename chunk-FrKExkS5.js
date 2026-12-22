@@ -1,0 +1,1 @@
+function a(s,t){if(t.isCustom)return t.name;let e=`maps.presets.${t.id}`,n=s.translate(e);return n===e?t.name:n}function o(s,t,e){let n=t.find(r=>!r.isCustom&&r.name.toLowerCase()===e.toLowerCase());return n?a(s,n):e}export{o as n,a as t};

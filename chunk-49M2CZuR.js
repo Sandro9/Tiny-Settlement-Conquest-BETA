@@ -1,0 +1,1 @@
+var e=null;function n(r){return e=r,()=>{e===r&&(e=null)}}function t(){return e?e():Promise.resolve()}export{t as n,n as t};
